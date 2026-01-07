@@ -110,59 +110,63 @@
 
 
 // 3
-let number = 12
+// let number = 12
 
-if (number === 0) console.log("the number is zero")
-else if (number > 0) console.log("number is positive");
-else console.log("the number is negative");
+// if (number === 0) console.log("the number is zero")
+// else if (number > 0) console.log("number is positive");
+// else console.log("the number is negative");
 
 // 4
-let marks = 89
-if (marks >= 90) console.log('A');
-else if (marks >= 75) console.log("B");
-else if (marks >= 60) console.log("C");
-else  console.log("Fail");
+// let marks = 89
+// if (marks >= 90) console.log('A');
+// else if (marks >= 75) console.log("B");
+// else if (marks >= 60) console.log("C");
+// else  console.log("Fail");
 
 // 5
-let username="admin"
-let password="12346"
+// let username="admin"
+// let password="12346"
 
-if(username==="admin" && password ==="12345")console.log("Login success");
-else console.log("Invalid Credentials");
+// if(username==="admin" && password ==="12345")console.log("Login success");
+// else console.log("Invalid Credentials");
 
 // 6
-let age = 25
-let isCitizen = false
+// let age = 25
+// let isCitizen = false
 
-if(age >= 18 && isCitizen) console.log("Eligible to vote");
-else console.log("Not eligible to vote");
+// if(age >= 18 && isCitizen) console.log("Eligible to vote");
+// else console.log("Not eligible to vote");
 
 // 7
-console.log(true && false);
-console.log(true || false);
-console.log(!true);
+// console.log(true && false);
+// console.log(true || false);
+// console.log(!true);
 
 // 8
-let num = 12
-if (num % 3 === 0 && num % 5 === 0) {
-  console.log("FizzBuzz");
-} else if (num % 3 === 0) {
-  console.log("Fizz");
-} else if (num % 5 === 0) {
-  console.log("Buzz");
-} else {
-  console.log(num);
-}
+// let num = 12
+// if (num % 3 === 0 && num % 5 === 0) {
+//   console.log("FizzBuzz");
+// } else if (num % 3 === 0) {
+//   console.log("Fizz");
+// } else if (num % 5 === 0) {
+//   console.log("Buzz");
+// } else {
+//   console.log(num);
+// }
 
 // 9
-let email = "test@gmail.com";
-let pass = "12345";
+// let email = "test@gmail.com";
+// let pass = "12345";
 
-if (email !== "" && pass.length >= 6) {
-  console.log("Form valid");
-} else {
-  console.log("Form invalid");
-}
+// if (email !== "" && pass.length >= 6) {
+//   console.log("Form valid");
+// } else {
+//   console.log("Form invalid");
+// }
+
+
+
+
 
 
 
