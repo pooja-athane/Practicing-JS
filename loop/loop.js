@@ -43,7 +43,7 @@
 //  let num = 44
 //  let isPrime = true
 
-//  if(num <-1){
+//  if(num <=1){
 //     isPrime = false
 //  }else{
 //     for(let i = 2; i <num ; i++){
@@ -59,14 +59,13 @@
 
 
 // for (let i = 1; i <= 20; i++) {
-//     console.log(i);
+//     
 
 //     if (i === 7) {
 //         // console.log(i);
 //         break;
-//     } else {
-//         continue
-//     }
+//     } 
+// console.log(i);
 // }
 
 // 7
@@ -98,3 +97,21 @@
 //     console.log(val);
     
 // }
+
+for(let i=1; i <=20; i++){
+    if(i %2 !==0){
+        console.log(i);
+        
+    }
+
+}
+
+// 12
+let num = 1234
+
+while(num>0){
+    let digit = num %10
+    Math.floor(num/10)
+
+
+}
